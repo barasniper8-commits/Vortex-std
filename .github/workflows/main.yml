@@ -10,7 +10,7 @@ on:
 jobs:
   rdp:
     runs-on: windows-latest
-    timeout-minutes: 299
+    timeout-minutes: 350
     permissions:
       contents: write
     steps:
